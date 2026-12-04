@@ -1,7 +1,5 @@
 # Planejamento no Taxi com Value Iteration e Policy Iteration
 
-Projeto do Grupo 7 para o Desafio da Semana 1 da unidade de Aprendizado por Reforço da Residência em Inteligência Artificial.
-
 O agente precisa buscar um passageiro em uma grade de 5 × 5 e levá-lo ao destino correto. O notebook compara dois algoritmos que usam as transições conhecidas do ambiente para planejar as ações do táxi.
 
 ## Como funciona
